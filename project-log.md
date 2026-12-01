@@ -19,3 +19,11 @@ permalink: /project-log/
 - initial selected motor - Mabuchi RF-500TB-12560 - total price: $4.85
 
 ![Excel table comparing motors for the wind turbine]({{ '/Resources/motor-comparison.png' | relative_url }})
+
+## Monday, 11/30/26
+- Designed a hub for blades
+- modeled a basic shape for the motor to test-fit with the blades and hub
+
+## Tuesday, 12/1/26
+- Designed a 25 degree twisted chord wing
+    - Same NACA 2412 design, length, and taper
