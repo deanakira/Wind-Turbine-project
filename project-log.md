@@ -27,3 +27,8 @@ permalink: /project-log/
 ## Tuesday, 12/1/26
 - Designed a 25 degree twisted chord wing
     - Same NACA 2412 design, length, and taper
+
+
+## Monday 12/28/26
+- Finally had Aliexpress deliver Mabuchi RF-500TB-12560 motor (almost a month of waiting!)
+- Designed motor mount for the Mabuchi RF500TB motor
